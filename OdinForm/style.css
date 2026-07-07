@@ -1,0 +1,172 @@
+@font-face {
+        font-family: NorseFont;
+        src: 
+            url('assets/Norsebold.otf') 
+            format('opentype');
+        font-weight: normal;
+        font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.page-container {
+    height: 100vh;
+    display: flex;
+    
+}
+
+.left-section {
+    background-image: url('assets/background.jpg');
+    background-size: cover;
+    background-position: center;
+    flex: 0 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Push banner up, credits downwards*/
+    padding: 2rem 0;                /* Maintain the spacing between elements and edge of screen */
+}
+
+.logo-banner {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    font-size: 2rem;
+    letter-spacing: 0.05em;
+}
+
+.logo-banner img {
+    height: 3.5rem;
+}
+
+.logo-banner h2 {
+    font-family: NorseFont, sans-serif;
+    text-align: center;
+}
+
+.reference {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.7rem;
+    padding-left: 1.5rem;
+}
+
+.intro-text {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid #E5E7EB;
+    font-size: 1.25rem;
+    font-weight: 500;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.right-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    padding: 0 10%;
+    max-width: 800px;
+    
+}
+
+h3 {
+    color: #4a7c59;
+    font-size: 1.4rem;       
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.01em; /* subtle tightening — looks sharper */
+}
+
+#intro-title {
+    margin-bottom: 1.5em;
+}
+
+.form-inputs-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 0;
+}
+
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+}
+
+input {
+    background-color: #f9fafb;
+    padding: 0.5rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    width: 100%;
+}
+
+input:focus {
+    background-color: #ffffff;
+    outline: none;
+    border-color: #2563EB;
+    box-shadow: 0 0 4px rgba(37, 99, 235, 0.2);
+}
+
+input.error {
+    border-color: red;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid #E5E7EB;
+    margin: 1.5rem 0;
+}
+
+button {
+    width: 100%;
+    max-width: 300px;
+    background: #596D48;
+    color: white;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease transform 0.1s ease;
+}
+
+button:hover {
+    background: #4a5e2f;
+    transform: translateY(-1px);  /* Subtle life effect */
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+a {
+    color:#4a7c59;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.login-label {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #6b7280;
+}
